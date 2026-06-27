@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/SentinelAI/venv/Scripts/python.exe",
+  "python.terminal.activateEnvInTriggeredTerminal": true
+}
